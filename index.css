@@ -1,0 +1,224 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff7f0;
+    margin: 0;
+    padding: 0;
+}
+
+.custom-nav-bar .nav-link {
+    color: #000000;
+    background: #fff;
+    border-radius: 30px;
+    margin: 0 10px;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(255, 102, 0, 0.05);
+}
+
+.custom-nav-bar .nav-link:hover,
+.custom-nav-bar .nav-link.active {
+    background: #acacac;
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(255, 102, 0, 0.15);
+}
+
+.top-bar a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+}
+
+nav:hover .nav-link {
+    border-radius: black, bold, 10px;
+    background-color: aqua;
+    text-decoration-color: #fff;
+}
+
+.service-box {
+    border-radius: 10px;
+    background: white;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    height: 100%;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+}
+
+.service-box img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.slideshow {
+    position: relative;
+    width: 100vw;
+    max-width: 1300px;
+    /* Giới hạn chiều rộng banner */
+    height: auto;
+    aspect-ratio: 16 / 5;
+    /* Thu gọn banner hơn */
+    margin: 0 auto 30px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slideshow img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.slideshow img.active {
+    opacity: 1;
+}
+
+.dots {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    z-index: 2;
+}
+
+.dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin: 0 5px;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: #fff;
+}
+
+.custom-btn {
+    background-color: transparent;
+    border: 1px solid #000000;
+    color: #000000;
+    transition: 0.3s;
+}
+
+.custom-btn:hover {
+    background-color: #ffff00;
+    color: rgb(0, 0, 0);
+    border-color: #ffff00;
+    box-shadow: 0 2px 6px rgba(255, 255, 0, 0.4);
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product-card {
+    width: 45%;
+    /* 2 sản phẩm mỗi hàng */
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    margin: 0 2.5px 20px 2.5px;
+    /* Cách đều 2 bên mỗi card 2.5px để tổng là 5px */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* Căn giữa các hộp */
+    gap: 0 5px;
+    /* Khoảng cách ngang giữa các hộp là 5px */
+}
+
+.product-card img {
+    width: 60%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.product-card h3 {
+    margin: 10px 0 5px;
+}
+
+.product-card p {
+    margin: 5px 0;
+    max-width: auto;
+}
+
+.add-to-cart {
+    margin-top: 10px;
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #218838;
+}
+
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.footer .footer-links {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer .footer-links li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.footer .footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer .footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer .footer-social {
+    margin-top: 15px;
+}
+
+.footer .footer-social a {
+    color: white;
+    font-size: 20px;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.footer .footer-social a:hover {
+    color: #ddd;
+}

@@ -1,0 +1,72 @@
+
+    body {
+        font-family: 'Roboto', sans-serif;
+        background-color: white;
+    }
+
+    .form-container {
+        max-width: 430px;
+        margin: 80px auto;
+        background-color: #fff;
+        padding: 35px 30px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    label {
+        font-weight: 500;
+        margin-top: 15px;
+    }
+
+    .form-control,
+    .form-select {
+        border-radius: 8px;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+
+    .form-select:focus,
+    .form-control:focus {
+        border-color: black;
+        box-shadow: 0 0 0 0.2rem rgba(255, 111, 0, 0.25);
+    }
+
+    .btn-login {
+        width: 100%;
+        background-color: white;
+        color: black;
+        padding: 10px;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        transition: background-color 0.3s;
+    }
+
+    .btn-login:hover {
+        background-color: white;
+    }
+
+    .form-footer {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .form-footer a {
+        color: black;
+        font-weight: 500;
+        text-decoration: none;
+    }
+
+    .form-footer a:hover {
+        text-decoration: underline;
+    }
+
+    .error {
+        background-color: white;
+        color: #b70000;
+        padding: 10px;
+        border-radius: 6px;
+        margin-bottom: 15px;
+        text-align: center;
+        font-size: 0.95rem;
+    }
